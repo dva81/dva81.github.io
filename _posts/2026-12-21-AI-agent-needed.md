@@ -11,9 +11,7 @@ categories: AI Leadership Digital_Workforce
 *AI-first is becoming the new standard. But are we confusing the technology we want to use with the business problem we need to solve?*
 
 Recently, I've been involved in several discussions about the future of business applications in an AI-driven world. The message is increasingly familiar: why are we still building applications and dashboards? Shouldn't we be building AI agents instead?
-
 I understand the thinking. AI agents can interpret information, reason about problems, generate content and increasingly execute complex activities. Why invest in traditional software when an intelligent agent might accomplish the same thing through a simple conversation?
-
 It's an attractive proposition. But I think we're overlooking something fundamental.
 
 **An agent can execute work. That doesn't automatically mean it can manage the business process around that work.**
@@ -21,36 +19,21 @@ It's an attractive proposition. But I think we're overlooking something fundamen
 ## A practical example
 
 Some time ago, I started developing a tool to simplify and standardise our internal estimation and bid preparation process.
-
 The problem wasn't a lack of AI. The problem was that people were working with different spreadsheets, different structures and different ways of preparing, reviewing and presenting information.
-
 Estimations, budgets, margins, risks and assumptions were scattered across documents. Reviewing an opportunity often meant navigating multiple files, reconciling figures and trying to understand how everything fitted together.
-
 So I started by structuring the process.
-
 I created a common data model, a consistent workflow and an interface that allows people to navigate through the information, adjust assumptions, review calculations and understand the overall picture.
-
 Naturally, the next step was to introduce AI agents to analyse customer documents, propose estimations, identify risks and prepare content.
 
-And that's where an interesting discussion emerged.
-
-Why build an application at all? Why not simply let an agent do everything?
+And that's where an interesting discussion emerged. Why build an application at all? Why not simply let an agent do everything?
 
 ## Intelligence is not the same as control
 
-Imagine an AI agent preparing a commercial proposal.
-
-It analyses the RFP, identifies requirements, proposes a work breakdown structure, estimates effort, identifies risks and generates the proposal.
-
-Impressive. And potentially a significant productivity improvement.
+Imagine an AI agent preparing a commercial proposal. It analyses the RFP, identifies requirements, proposes a work breakdown structure, estimates effort, identifies risks and generates the proposal. Impressive. And potentially a significant productivity improvement.
 
 But what happens next?
 
-Who validates the assumptions? Who decides whether the proposed margin is acceptable? How do we compare different scenarios? How do we ensure that changes to the estimate are reflected consistently across the budget, resource plan and proposal?
-
-And perhaps most importantly, how do we ensure that everyone follows the same process?
-
-Of course, an agent can support all these activities. It can even automate many of the checks.
+Who validates the assumptions? Who decides whether the proposed margin is acceptable? How do we compare different scenarios? How do we ensure that changes to the estimate are reflected consistently across the budget, resource plan and proposal? And perhaps most importantly, how do we ensure that everyone follows the same process? Of course, an agent can support all these activities. It can even automate many of the checks.
 
 But **automating individual activities is not the same as governing an end-to-end business process.**
 

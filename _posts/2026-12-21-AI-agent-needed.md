@@ -3,7 +3,7 @@
 layout: post
 title: Maybe we're asking the wrong question. Do we really need an AI agent for everything?
 date: 2026-12-20
-description: AI-first is becoming the new standard. But are we confusing the technology we want to use with the business problem we need to solve? Recently, I've been involved in several discussions about the future of business applications in an AI-driven world. The message is increasingly familiar: why are we still building applications and dashboards? Shouldn't we be building AI agents instead?
+description: AI-first is becoming the new standard. But are we confusing the technology we want to use with the business problem we need to solve? Recently, I've been involved in several discussions about the future of business applications in an AI-driven world. The message is increasingly familiar. why are we still building applications and dashboards? Shouldn't we be building AI agents instead?
 categories: AI Leadership Digital_Workforce
 ---
 
